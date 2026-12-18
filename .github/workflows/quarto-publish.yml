@@ -23,7 +23,17 @@ jobs:
       - name: Install dependencies
         run: |
           install.packages("pak")
-          pak::pkg_install(c("any::rmarkdown", "any::knitr", "any::divent"))
+          pak::pkg_install(
+            c(
+              "any::rmarkdown",
+              "any::knitr",
+              "any::tidyverse",
+              "any::divent",
+              "any::ggspatial",
+              "any::sf",
+              "any::terra"
+            )
+          )
         shell: Rscript {0}
       - name: Publish to GitHub Pages
         uses: quarto-dev/quarto-actions/publish@v2
