@@ -8,7 +8,7 @@ author:
   - name: Vincyane Badouard
     orcid: 0009-0007-7054-4010
 abstract: >
-  Repositioning the trees of the ALT project in Paracou (<1 cm DBH).
+  Repositioning the trees of the ALT project in Paracou (>1 cm DBH).
 format:
   html:
     toc: true
