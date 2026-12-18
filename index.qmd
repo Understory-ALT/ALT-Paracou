@@ -751,7 +751,7 @@ quadrats %>%
 The field coordinates of the trees are measured within each quadrat (values theoretically ranging from 0 to 10 metres).
 
 ```{r}
-read.csv2("data/trees.csv") %>% 
+read_csv("data/trees.csv") %>% 
   # Homogenize the column names
   rename(
     subplot = "Subplot",
@@ -759,7 +759,7 @@ read.csv2("data/trees.csv") %>%
     quadrat_y = "Quadra.nb.Y",
     x_field = "Dist.X",
     y_field = "Dist.Y",
-    diameter = "DBH"
+    diameter = "Diameter"
   ) %>% 
   drop_na() -> 
   trees
